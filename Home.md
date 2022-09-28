@@ -34,15 +34,18 @@ Pandemic เป็นเกมแนวผจญภัยซึ่งเรา�
 
 # ทีมงาน
 
-![ปุญญ์](https://user-images.githubusercontent.com/110958597/192558795-81189eb5-be33-4266-8a3d-ff201eb04885.jpg)
+<a href="" width="100%" height="auto">
+  <img src="https://user-images.githubusercontent.com/110958597/192558795-81189eb5-be33-4266-8a3d-ff201eb04885.jpg" width="25%" height="460"/>
+  <img src="https://user-images.githubusercontent.com/110958597/192558403-010ed49a-452a-435a-971a-7d7e358122bc.jpg" width="25%" height="460"/>
+  <img src="https://user-images.githubusercontent.com/110958597/192558479-41b24114-b43e-4056-9604-0ecff0cc3dc5.jpg" width="25%" height="460"/>
+</a>
 
-นางสาวปุญญ์ บุญชูวิทย์ เป็น Designer ออกแบบทุกอย่างที่ใช้ภายในเกม
-  
-![พีท](https://user-images.githubusercontent.com/110958597/192558403-010ed49a-452a-435a-971a-7d7e358122bc.jpg)
+<div>
+  <table>
+      <td width="300px" align="center">นางสาวปุญญ์ บุญชูวิทย์<br>Designer<br>ออกแบบทุกอย่างที่ใช้ภายในเกม</td>
+      <td width="320px" align="center">นายรัชพล แปรงทอง<br>Manager and Tester<br>คนคอยเสนอความคิดเห็น<br>ตามงานเพื่อนแต่ละคน</td>
+      <td width="300px" align="center">นายอัฎษฎา วิริยา<br>Programmer<br>เขียนโค้ดทุกอย่างภายในเกม</td>
+  </table>
+</div>
 
-นายรัชพล แปรงทอง เป็น Manager and Tester เป็นคนคอยเสนอความคิดเห็นและตามงานเพื่อนแต่ละคน
-
-![อัส](https://user-images.githubusercontent.com/110958597/192558479-41b24114-b43e-4056-9604-0ecff0cc3dc5.jpg)
-
-นายอัฎษฎา วิริยา เป็น Programmer เขียนโค้ดทุกอย่างภายในเกม
 
