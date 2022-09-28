@@ -42,9 +42,9 @@ Pandemic เป็นเกมแนวผจญภัยซึ่งเรา�
 
 <div>
   <table>
-      <td width="300px" align="center">นางสาวปุญญ์ บุญชูวิทย์<br>Designer<br>ออกแบบทุกอย่างที่ใช้ภายในเกม</td>
-      <td width="320px" align="center">นายรัชพล แปรงทอง<br>Manager and Tester<br>คนคอยเสนอความคิดเห็น<br>ตามงานเพื่อนแต่ละคน</td>
-      <td width="300px" align="center">นายอัฎษฎา วิริยา<br>Programmer<br>เขียนโค้ดทุกอย่างภายในเกม</td>
+      <td width="260px" align="center">นางสาวปุญญ์ บุญชูวิทย์<br>Designer<br>ออกแบบทุกอย่างที่ใช้ภายในเกม</td>
+      <td width="280px" align="center">นายรัชพล แปรงทอง<br>Manager and Tester<br>คนคอยเสนอความคิดเห็น<br>ตามงานเพื่อนแต่ละคน</td>
+      <td width="260px" align="center">นายอัฎษฎา วิริยา<br>Programmer<br>เขียนโค้ดทุกอย่างภายในเกม</td>
   </table>
 </div>
 
